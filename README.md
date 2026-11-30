@@ -4,7 +4,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=transparent&height=140&text=Guilherme%20Bernardino&fontColor=FFFFFF&fontSize=52&fontAlign=50&fontAlignY=50&desc=Software%20Engineering%20%C2%B7%20Curitiba%2C%20BR&descAlign=50&descAlignY=78&descSize=16" />
   <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=transparent&height=140&text=Guilherme%20Bernardino&fontColor=24292F&fontSize=52&fontAlign=50&fontAlignY=50&desc=Software%20Engineering%20%C2%B7%20Curitiba%2C%20BR&descAlign=50&descAlignY=78&descSize=16" />
-  <img alt="Guilherme Bernardino — Software Engineering · Curitiba, BR" width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=140&text=Guilherme%20Bernardino&fontColor=24292F&fontSize=52&fontAlign=50&fontAlignY=50&desc=Software%20Engineering%20%C2%B7%20Curitiba%2C%20BR&descAlign=50&descAlignY=78&descSize=16" />
+  <img alt="Guilherme Bernardino Czelusniak— Software Engineering · Curitiba, BR" width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=140&text=Guilherme%20Bernardino&fontColor=24292F&fontSize=52&fontAlign=50&fontAlignY=50&desc=Software%20Engineering%20%C2%B7%20Curitiba%2C%20BR&descAlign=50&descAlignY=78&descSize=16" />
 </picture>
 
 <picture>
